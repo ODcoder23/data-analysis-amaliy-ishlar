@@ -1,6 +1,6 @@
 # Data Analysis: amaliy ishlar
 
-**Talaba:** ____________ · **Guruh:** ____________ · **Kurs:** Data Analysis (TIU)
+**Talaba:** Abdurahmon Odilbekov · **Guruh:** AT_1-24 · **Kurs:** Data Analysis (TIU)
 
 Bu repoda kurs davomida berilgan amaliy topshiriqlar, oraliq nazorat va yakuniy ish yechimlari jamlangan.
 Topshiriq shablonlari va datasetlar o'qituvchining
