@@ -18,7 +18,7 @@ Bo'sh kataklar to'ldirilgan va har bir bo'lim oxiriga yozma javoblar qo'shilgan.
 | [`amaliyot-10-groupby`](amaliyot-10-groupby) | `superstore_groupby_tahlili.ipynb` | `groupby`, `agg`, `transform`, `filter`, `pivot_table` (Superstore) | Avtomatik tekshiruv **90/90**. 30% va undan katta chegirmali 1 393 ta sotuv jami −135K $ zarar keltirgan |
 | [`amaliyot-10-seaborn`](amaliyot-10-seaborn) | `seaborn_odatlar_tahlili.ipynb` | Seaborn: taqsimot, kategoriya, regressiya, heatmap | Barcha tekshiruvlar o'tdi. Imtihon bali bilan eng kuchli bog'liq odat — o'qish soati (r = 0.83) |
 | [`amaliyot-11-vaqt-qatorlari`](amaliyot-11-vaqt-qatorlari) | `melburn_harorat_tahlili.ipynb` | `resample`, `rolling`, `shift`, dekompozitsiya, ACF | 10 yillik Melburn harorati: kuchli yillik mavsum (fevral 15.4 °C, iyul 6.7 °C), aniq trend yo'q |
-| [`oraliq-nazorat`](oraliq-nazorat) | `oraliq_nazorat.ipynb` | NumPy va pandas (1–6 mavzular), 40 ta topshiriq | Yechimlar ID raqamga bog'liq emas: 30 ta variantning hammasida **100/100** bilan tekshirilgan |
+| [`oraliq-nazorat`](oraliq-nazorat) | `oraliq_nazorat.ipynb` | NumPy va pandas (1–6 mavzular), 40 ta topshiriq | Talaba ID 7 (8-variant): **100/100**, natija `natija_7.json` da |
 | [`yakuniy-ish`](yakuniy-ish) | `talabalar_hayoti_tahlili.ipynb` | To'liq tahlil: yuklash → tozalash → profil → guruhlash → hisobot | 4 464 talaba ma'lumoti. Tozalangan jadval va profil fayllari saqlandi, yakuniy hisobot notebook oxirida |
 
 ## Ishga tushirish
@@ -40,11 +40,8 @@ Har bir notebook o'z papkasidagi fayllarni nisbiy yo'l bilan o'qiydi, shuning uc
 
 ## Oraliq nazorat haqida
 `oraliq_nazorat.ipynb` dagi ma'lumotlar talaba ID raqamiga qarab yaratiladi.
-Shuning uchun notebook **bajarilmagan** holda saqlangan va 1-katakda `TALABA_ID = 0` turibdi.
-Topshirishdan oldin:
-1. `TALABA_ID` ga o'z raqamingizni yozing.
-2. `Run all` qiling.
-3. `natija()` chiqargan ball va `natija_<ID>.json` faylini tekshiring.
+Notebook `TALABA_ID = 7` (8-variant) bilan ishga tushirilgan. 40 ta topshiriqning hammasi to'g'ri: **100/100**.
+`tekshirish.py` ning `natija()` funksiyasi yozgan natija `natija_7.json` faylida saqlangan.
 
 ## Texnologiyalar
 Python 3.12 · pandas 2.3 · NumPy · Matplotlib · Seaborn · SciPy · statsmodels · Jupyter
