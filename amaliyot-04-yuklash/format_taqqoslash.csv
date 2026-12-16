@@ -1,0 +1,6 @@
+format,hajm_MB,CSV_ga_nisbatan,yozish_s,oqish_s,qiymatlar_bir_xil,tiplar_saqlandi,category_ustunlar
+CSV,2.5042,1.0,0.1745,0.0325,True,False,0
+Excel,2.2724,0.9074,6.6387,4.7364,True,False,0
+JSON,6.3622,2.5406,0.0647,0.1201,True,False,0
+Parquet (snappy),0.4937,0.1971,0.0189,0.0039,True,True,3
+Parquet (gzip),0.4043,0.1615,0.1294,0.0043,True,True,3

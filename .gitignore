@@ -11,3 +11,6 @@ __pycache__/
 .DS_Store
 Thumbs.db
 desktop.ini
+
+# 4-amaliyot: notebook ishga tushganda qayta yaratiladigan katta oraliq fayllar
+amaliyot-04-yuklash/chiqish/
